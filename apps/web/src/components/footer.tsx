@@ -122,12 +122,12 @@ export function Footer() {
           </div>
           <div className="flex justify-center pt-2">
             <a
-              href="https://merktop.com"
+              href="https://merktopai.com"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[11px] text-text-placeholder tracking-[1px] transition-colors duration-300 hover:text-accent"
             >
-              Powered by <span className="font-semibold">Merktop</span>
+              Powered by <span className="font-semibold">Merktop AI</span>
             </a>
           </div>
         </div>
